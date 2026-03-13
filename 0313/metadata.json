@@ -1,0 +1,5 @@
+{
+  "name": "每日早报 Daily Morning Report",
+  "description": "A high-fidelity WeChat Mini Program style daily report aggregator featuring AI news, business insights, fun facts, gossip, and daily almanac suggestions.",
+  "requestFramePermissions": []
+}
